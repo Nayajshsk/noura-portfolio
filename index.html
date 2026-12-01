@@ -768,6 +768,30 @@ h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:0}
 .hero .ln{line-height:1.1}
 .desk .seal{left:calc(50% - min(52px,6.5vw));top:-1%}
 @media (max-width:900px){.hero .name{font-size:clamp(88px,25vw,140px)}.desk .seal{left:calc(50% - min(40px,10vw))}}
+
+/* v4: hero cluster + roomier envelope */
+@media (min-width:901px){.hero{grid-template-columns:1.1fr .9fr}}
+.hero .namerow{display:block;margin-top:14px}
+.hero .name{font-size:clamp(110px,15vw,240px)}
+.hero .sur{font-size:clamp(48px,5.6vw,92px)}
+.hero .lead{max-width:50ch}
+.desk .avatar{position:absolute;width:min(300px,34vw);height:auto;left:calc(50% + min(10px,1vw));top:22%;z-index:2;margin:0;filter:drop-shadow(0 18px 18px rgba(142,31,69,.22))}
+.desk .badge{left:calc(50% - min(230px,28vw));width:min(300px,34vw);top:2%}
+.desk .seal{left:calc(50% - min(230px,28vw) + min(150px,17vw) - min(52px,6.5vw));top:-3%}
+@media (max-width:900px){
+  .hero .name{font-size:clamp(96px,28vw,150px)}
+  .desk{height:min(430px,110vw)}
+  .desk .badge{width:min(210px,52vw);left:4%;top:2%}
+  .desk .seal{left:calc(4% + min(105px,26vw) - 40px)}
+  .desk .avatar{width:min(220px,50vw);left:auto;right:0;top:auto;bottom:0}
+}
+.env2.big .pocket{top:-42%;height:84%}
+.env2.big .card2{padding:6% 3% 17%}
+.env2.big .card2 b{font-size:12.8cqw}
+.env2.big .card2 small{font-size:4.4cqw}
+.env2.big .card2 .role{font-size:3.2cqw;margin-top:2.6cqw}
+.env2.big .card2 i{font-size:3.4cqw!important;margin-top:1.6cqw}
+@media (max-width:820px){.env2.big .pocket{top:-56%;height:98%}}
 </style>
 </head>
 <body>
@@ -819,13 +843,13 @@ h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:0}
         <span class="ln"><span class="name">نورة</span></span>
         <span class="ln"><span class="sur">العتيبي</span></span>
       </h2>
-      <img class="avatar" src="img/naya-loop.webp" alt="" aria-hidden="true" width="420" height="359" decoding="async">
       </div>
       <div class="ticket tk">مصممة جرافيك أول <span style="opacity:.5">·</span> مدرّبة في منصة نمكّن</div>
       <p class="lead">أحوّل الأفكار والمحتوى الخام إلى هويات وحملات ومطبوعات وعروض تقديمية بالموشن، وأصنع أفلامًا ومحتوى بصريًا بالذكاء الاصطناعي.</p>
       <div class="cta"><a class="btn pri" href="#work">استعراض الأعمال</a><a class="btn ghost" href="#about">نبذة عنّي</a></div>
     </div>
     <div class="desk" aria-hidden="true">
+      <img class="avatar" src="img/naya-loop.webp" alt="" width="420" height="359" decoding="async">
       <div class="badge" data-depth="26"><img class="bimg" src="img/ui/id-badge.webp" alt=""><div class="win"><img src="img/ui/naya-head.webp" alt=""></div><div class="nm">نورة العتيبي<small>Graphic Designer</small></div></div>
       <div class="seal" data-depth="40"><span>ن</span></div>
     </div>
