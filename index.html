@@ -798,6 +798,20 @@ h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:0}
 .cc .cv:has(.p4) .p2{inset-inline-start:30%;top:34%;z-index:4;rotate:2deg}
 .cc .cv:has(.p4) .p3{inset-inline-start:5%;top:52%;rotate:4deg;z-index:2}
 .cc .cv:has(.p4) .p4{inset-inline-start:55%;top:52%;rotate:-4deg;z-index:2}
+
+/* v5: work page — category title at the side, cards stacked */
+@media (min-width:901px){
+  .cat{display:grid;grid-template-columns:minmax(220px,290px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+  .cat-h{position:sticky;top:120px;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:0}
+  .cat-h .k{font-size:64px}
+  .cat-h h2{font-size:clamp(26px,2.6vw,36px);line-height:1.25}
+  .cat-h p{margin-top:0;width:auto;line-height:1.7}
+  .cat-h .c{margin-inline-start:0;order:3}
+  .cat .grid{grid-template-columns:1fr;padding-top:0;gap:26px}
+  .cat .card{display:grid;grid-template-columns:minmax(200px,34%) 1fr;gap:22px;align-items:center;padding:14px 22px 14px 14px}
+  .cat .card .meta{margin-top:0}
+  .cat .card .bl{-webkit-line-clamp:4}
+}
 </style>
 </head>
 <body>
