@@ -1096,7 +1096,7 @@ h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:0}
   TYPES.forEach(function(c,k){
     var ps=P.filter(function(p){return p.ty===c[0]});if(!ps.length)return;
     var a=el('a',{class:'cc',href:'#t-'+c[0],'aria-label':c[1]+'، '+nProj(ps.length)});
-    var FC={ai:['concept','ai','shade'],brand:['matcha','shawis','gaca'],print:['gami-national','social','gami-cards'],ppt:['ppt','dcg','proposal']}[c[0]]||[];var top=FC.map(function(id){return ps.filter(function(p){return p.id===id})[0]}).filter(Boolean);ps.forEach(function(p){if(top.length<3&&top.indexOf(p)<0)top.push(p)});var ph=top.slice(0,3).map(function(p,i){return '<span class="ph p'+i+'"><img src="'+p.coverSrc+'" alt="" loading="lazy"></span>'}).join('');
+    var FC={ai:['roamane','fcc','rima'],brand:['matcha','shawis','gaca'],print:['gami-national','social','gami-cards'],ppt:['ppt','dcg','proposal']}[c[0]]||[];var top=FC.map(function(id){return ps.filter(function(p){return p.id===id})[0]}).filter(Boolean);ps.forEach(function(p){if(top.length<3&&top.indexOf(p)<0)top.push(p)});var ph=top.slice(0,3).map(function(p,i){return '<span class="ph p'+i+'"><img src="'+p.coverSrc+'" alt="" loading="lazy"></span>'}).join('');
     a.innerHTML='<div class="cv"><span class="tb">'+pad(k)+' · '+c[1]+'</span>'+ph+'</div><div class="tx"><span class="n">'+pad(k)+'</span><h3>'+c[1]+'<span class="en">'+c[2]+'</span></h3><p>'+c[3]+'</p><ul>'+ps.map(function(p){return '<li>'+p.title+'</li>'}).join('')+'</ul><span class="go">عرض الملف · '+nProj(ps.length)+' ←</span></div>';
     clist.appendChild(rv(a));
   });
