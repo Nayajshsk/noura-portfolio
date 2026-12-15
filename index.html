@@ -1246,7 +1246,7 @@ h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:0}
   function zoomBtn(m,cls){var b=el('button',{class:cls,type:'button','aria-label':'تكبير: '+(m.cap||'')});b.innerHTML='<img src="'+m.src+'" width="'+m.w+'" height="'+m.h+'" alt="'+(m.cap||'')+'" loading="lazy">';b.addEventListener('click',function(){openImg(m.src,m.cap||'')});return b}
   function fileCard(m){
     var c=el('section',{class:'fcard'});
-    c.innerHTML='<div class="ftab">ملف · '+m.title+'</div><div class="fbody"><div class="fhero"><span class="tape"></span></div><div class="fside"><p class="fsub">'+m.sub+'</p><div class="ftabs"></div><button type="button" class="fall">عرض كل أوراق الشخصية ('+m.all.length+')</button></div></div><div class="fmore gal" hidden></div>';
+    c.innerHTML='<div class="ftab">ملف · '+m.title+'</div><div class="fbody"><div class="fhero"><span class="tape"></span></div><div class="fside"><p class="fsub">'+m.sub+'</p><div class="ftabs"></div><button type="button" class="fall">'+(m.btn||'عرض كل أوراق الشخصية')+' ('+m.all.length+')</button></div></div><div class="fmore gal" hidden></div>';
     c.querySelector('.fhero').appendChild(zoomBtn(m.hero,'fz'));
     var tb=c.querySelector('.ftabs');
     m.tabs.forEach(function(t){var f=el('figure',{class:'ft'});f.appendChild(zoomBtn(t.img,'fz'));f.appendChild(el('figcaption',null,'<b>'+t.k+'</b>'+(t.n>1||!m.unit?'<i>'+t.n+' '+(m.unit||'ورقة')+'</i>':'')));tb.appendChild(f)});
